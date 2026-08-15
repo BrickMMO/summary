@@ -19,98 +19,48 @@
 
 ![BrickMMO](images/class.png)
 
-At [Humber Polytechnic](https://humber.ca) we desired to provide our programming students the opportunity to work with advanced technology such as autonomous driving cars, Global Positioning Systems (GPS), AI, Machine Learning, the blockchain, and more. However, some of these concepts can be expensive and difficult to access.
+BrickMMO was created as an experimental smart-city platform that provides students with a practical environment in which to explore and apply these technologies through programming. Rather than learning advanced concepts in isolation, students can develop software that interacts with a physical and digital city, allowing them to experiment with real-world systems and see the results of their work.
 
-BrickMMO was created to provide programming students with a sanbox to apply these advanced coding concepts. The smart city platform has the following applications in some stage of completion:
+The platform has grown into a collection of interconnected applications and technologies, including:
 
-    - Global Positioning System (using the [Pixy2](https://pixycam.com/pixy2/) camera)
-    - Wireless Charging Stations
-    - AI generated radio station
-    - Mapping system
-    - [Loot](https://loot.brickmmo.com/) crypto currency
+    - Global Positioning System (GPS) - a physical GPS system using the Pixy2 camera to identify and track vehicles within the city.
+    - Wireless Charging Stations - physical infrastructure that allows autonomous vehicles to interact with charging stations throughout the city.
+    - Lively Radio - an AI-generated radio station that provides dynamic programming and content for the city.
+    - Mapping System — a digital mapping platform representing the BrickMMO city and its infrastructure.
+    - Loot - a cryptocurrency system developed as part of the city's digital economy.
+    - Autonomous Driving System - a system that allows physical vehicles to navigate the BrickMMO city autonomously.
+
+Together, these systems create a miniature smart city in which students can develop, test, integrate, and demonstrate advanced programming concepts in an applied environment.
 
 ## Rules of BrickMMO
 
-BrickMMO has one important rule: 
+BrickMMO has one important rule:
 
-**Everything must must be made of LEGO&reg; bricks**
+**Everything must be made from LEGO® bricks.**
 
-We do this for two primary reasons:
+![BrickMMO](images/smart-city.jpg)
 
-    1. Requiring students to build everything using LEGO&reg; bricks will force students to re-invent solutions.
+This constraint serves two purposes:
 
-    For example, having students create a GPS is relatively easy. Students can pourchase GPS hardware, copy code from the internet, and they are basically finished. However, if students are asked to build a GPS using only LEGO&reg;, they will need to brainstorm new solutions. 
+**Encouraging innovation** - Students cannot simply purchase existing hardware and copy solutions. Building systems such as GPS or autonomous vehicles from LEGO® forces students to understand the problem, develop their own solutions, and experiment with new approaches.
 
-    2. Technology can be intimidating. Learning advanced technology using LEGO&reg; breaks down barriers and students feel they can do this. 
+**Making technology approachable** - Advanced technologies such as AI, GPS, and autonomous vehicles can be intimidating. LEGO® provides a familiar, accessible medium that allows students to explore complex technologies with confidence.
 
+## Cross-Program Collaboration
 
+Although BrickMMO was initially designed for programming students, the project quickly expanded beyond programming. Building a smart city requires a range of skills, and students from Graphic Design, Electrical Engineering, Mechatronics, Multimedia, and other programs have contributed to the project.
 
+## Future of BrickMMO
 
+BrickMMO is an ongoing project with no defined endpoint. Students are challenged to continue adding real-world applications and systems to the city until the smart city comes alive. Each new system creates opportunities for students to explore new technologies, solve new problems, and build upon the work of previous students.
 
-### Ice Breakers
+## LEGO&reg; Escape Room
 
-A series of team-building activities designed for early-semester engagement and group formation.
-
-#### Building Competitions
-
-Students are placed in groups, given a bin of LEGO&reg; bricks, and a challenge. Results are showcased and voted on to determine a winning team. Past challenges include building the tallest freestanding structure or creating the best artistic design.
-
-![HLO Collaboration](images/hlo-collaboration.png) ![HLO Leadership](images/hlo-leadership.png)
-
-#### Blind Build
-
-A communication-focused activity where students are split into groups of builders and callers. Callers receive instructions for a small LEGO&reg; kit, while the builders are given the bricks. Using verbal or limited communication methods, they must work together to complete the build. Results are often entertaining and comical.
-
-![HLO Collaboration](images/hlo-collaboration.png) ![HLO Communication](images/hlo-communication.png)
-
-> Warning: activities can get surprisingly competitive!
-
-### Hackathons
-
-Hackathons are typically run as a one or two day sessions and can be customized to align with your course content.
-
-#### Build a Solution
-
-A custom-design challenge where students are given a problem and must construct a solution using LEGO&reg; bricks. Examples include designing a library of the future, building a control panel, or exploring solutions to real-world issues like poverty.
-
-![HLO Critical Thinking](images/hlo-critical.png) ![HLO Innovation](images/hlo-innovation.png)
-
-#### Build, Code, Race
-
-![Build, Code, Race](images/race.png)
-
-Students are given a remote-controlled LEGO&reg; car, an Xbox controller, and a section of racetrack. They can modify both the car and track using LEGO&reg; bricks and improve performance through code optimization. The activity concludes with a series of races.
-
-![HLO Digital Fluency](images/hlo-digital.png) ![HLO Collaboration](images/hlo-collaboration.png) ![HLO Systems Thinking](images/hlo-systems.png) ![HLO Innovation](images/hlo-innovation.png)
-
-#### Introduction to Code
-
-An introduction to coding session where students learn coding basics using [Scratch](https://scratch.mit.edu/) or [Python](https://www.python.org/). Participants build and program simple LEGO&reg; devices such as parking gates, remote-controlled cars, or interactive puzzles.
-
-![HLO Digital Fluency](images/hlo-digital.png) ![HLO Critical Thinking](images/hlo-critical.png) ![HLO Strategic Problem Solving](images/hlo-strategic.png)
-
-### Brain Teasers
-
-![Three C's](images/three.png) ![Tetris Puzzle](images/tetris.png) ![Towers](images/tower.png)
-
-Short, 15-minute activities that are perfect for starting a class:
-
-- Cube Puzzle
-- Tower Puzzle  
-- Tetris Puzzle  
-- Build a Duck  
-
-![HLO Critical Thinking](images/hlo-critical.png) ![HLO Strategic Problem Solving](images/hlo-strategic.png)
-
-### LEGO&reg; Escape Room
+The Smart City Development Platform has been used to create other projetcs such as [Lystex](https://lystex.codeadam.ca/).
 
 ![Lystex](images/lystex.png)
 
 [Lystex](https://lystex.codeadam.ca/) is a LEGO&reg;-based escape room set on an alien planet. Participants must use an Xbox controller to navigate a Mars rover back to the command centre before the planet explodes.
-
-![HLO Collaboration](images/hlo-collaboration.png) ![HLO Strategic Problem Solving](images/hlo-strategic.png) ![HLO Leadership](images/hlo-leadership.png)
-
-Explore more details on each activity on the [Activities](https://activities.codeadam.ca/) page.
 
 > <small>LEGO® is a trademark of the LEGO Group of companies which does not sponsor, authorize or endorse this site.</small>
 
@@ -118,7 +68,7 @@ Explore more details on each activity on the [Activities](https://activities.cod
 
 ## Make Contact
 
-Reach out to request an activity for your students:
+Reach out to request more information on the BrickMMO initiative:
 
 <form id="contactForm" action="#" method="post" style="max-width:800px;">
     <label for="name">Name:</label><br>
@@ -135,8 +85,8 @@ Reach out to request an activity for your students:
 
 ---  
 
-<a href="https://brickcolab.com">
-<img src="https://cdn.brickcolab.com/images@1.0.0/brickcolab-logo-coloured-horizontal.png" width="100">
+<a href="https://brickmmo.com">
+<img src="https://cdn.brickmmo.com/images@1.0.0/brickmmo-logo-coloured-horizontal.png" width="100">
 </a>
 
 <style>
@@ -165,6 +115,5 @@ input, textarea {
     width: 100%;
     font-size: 1em;
 }
-
 
 </style>
