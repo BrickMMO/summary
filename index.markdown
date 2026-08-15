@@ -30,8 +30,8 @@ The platform has grown into a collection of interconnected applications and tech
 - Loot - a cryptocurrency system developed as part of the city's digital economy.
 - Autonomous Driving System - a system that allows physical vehicles to navigate the BrickMMO city autonomously.
 
-> A fill list of applications can be viewed here:
-> https://applications.brickmmo.com/toggle
+> A fill list of applications can be viewed here:  
+> [https://applications.brickmmo.com/toggle](https://applications.brickmmo.com/toggle)
 
 Together, these systems create a miniature smart city in which students can develop, test, integrate, and demonstrate advanced programming concepts in an applied environment.
 
