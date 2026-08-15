@@ -1,7 +1,7 @@
 <script src="form.js"></script>
 <style>@import url("//readme.codeadam.ca/readme.css");</style>
 
-<img src="https://cdn.brickcolab.com/images@1.0.0/brickcolab-logo-coloured-horizontal.png" alt="BrickCoLab" height="100" style="margin-bottom: 10px;" />
+<img src="https://cdn.brickmmo.com/images@1.0.0/brickmmo-logo-coloured-horizontal.png" alt="BrickMMO" height="100" style="margin-bottom: 10px;" />
 
 <div style="position: relative; width: 100%; max-width: 100%; height: 0; padding-bottom: 56.25%; margin-bottom: 20px;">
     <video style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" controls poster="images/poster.png">>
@@ -13,37 +13,39 @@
 
 ---
 
-## What is BrickCoLab?
+## What is BrickMMO?
 
-[BrickCoLab](https://brickcolab.com) is a collection of team building activities using LEGO&reg; bricks to promote collaboration, effective communication, critical thinking, and strategfic problem solving. Under this classroom initiative, these activities have been optimized to run in the classroom environment and emphasize the [Humber Learning Outcomes](https://humber.ca/myemployabilityjourney/). 
+[BrickMMO](https://brickmmo.com) is a Smart City Development Platform built using only LEGO&reg; bricks. 
 
-<table><tr>
-<td><img src="images/hlo-collaboration.png"><br>Collaboration</td>
-<td><img src="images/hlo-communication.png"><br>Communication</td>
-<td><img src="images/hlo-critical.png"><br>Critical Thinking</td>
-<td><img src="images/hlo-indigenous.png"><br>Indigenous Ways of Knowing</td>
-</tr><tr>
-<td><img src="images/hlo-digital.png"><br>Digital Fluency</td>
-<td><img src="images/hlo-diversity.png"><br>Equity, Diversity, Inclusion</td>
-<td><img src="images/hlo-innovation.png"><br>Innovation</td>
-<td><img src="images/hlo-leadership.png"><br>Leadership</td>
-</tr><tr>
-<td><img src="images/hlo-professionalism.png"><br>Professionalism</td>
-<td><img src="images/hlo-strategic.png"><br>Problem Solving</td>
-<td><img src="images/hlo-sustainability.png"><br>Sustainability</td>
-<td><img src="images/hlo-systems.png"><br>Systems Thinking</td>
-</tr>
-</table>
+![BrickMMO](images/class.png)
 
-> Check out the [BrickCoLab](https://brickcolab.com/) website for corporate team building.
+At [Humber Polytechnic](https://humber.ca) we desired to provide our programming students the opportunity to work with advanced technology such as autonomous driving cars, Global Positioning Systems (GPS), AI, Machine Learning, the blockchain, and more. However, some of these concepts can be expensive and difficult to access.
 
-## BrickCoLab Classroom Activities
+BrickMMO was created to provide programming students with a sanbox to apply these advanced coding concepts. The smart city platform has the following applications in some stage of completion:
 
-Activities are designed to be integrated directly into your classroom as an icebreaker or full class hackathon. Reach out to schedule a session.
+    - Global Positioning System (using the [Pixy2](https://pixycam.com/pixy2/) camera)
+    - Wireless Charging Stations
+    - AI generated radio station
+    - Mapping system
+    - [Loot](https://loot.brickmmo.com/) crypto currency
 
-![LEGO Room](images/room.png)
+## Rules of BrickMMO
 
-Choose from the prepared activities outlined below, or request a custom activity designed for your program content and learning objectives. 
+BrickMMO has one important rule: 
+
+**Everything must must be made of LEGO&reg; bricks**
+
+We do this for two primary reasons:
+
+    1. Requiring students to build everything using LEGO&reg; bricks will force students to re-invent solutions.
+
+    For example, having students create a GPS is relatively easy. Students can pourchase GPS hardware, copy code from the internet, and they are basically finished. However, if students are asked to build a GPS using only LEGO&reg;, they will need to brainstorm new solutions. 
+
+    2. Technology can be intimidating. Learning advanced technology using LEGO&reg; breaks down barriers and students feel they can do this. 
+
+
+
+
 
 ### Ice Breakers
 
