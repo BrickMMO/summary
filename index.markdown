@@ -25,10 +25,13 @@ The platform has grown into a collection of interconnected applications and tech
 
 - Global Positioning System (GPS) - a physical GPS system using the Pixy2 camera to identify and track vehicles within the city.
 - Wireless Charging Stations - physical infrastructure that allows autonomous vehicles to interact with charging stations throughout the city.
-- Lively Radio - an AI-generated radio station that provides dynamic programming and content for the city.
+- Lively Radio - an AI-generated radio station that provides dynamic programming and content for the city including live traffic reports.
 - Mapping System — a digital mapping platform representing the BrickMMO city and its infrastructure.
 - Loot - a cryptocurrency system developed as part of the city's digital economy.
 - Autonomous Driving System - a system that allows physical vehicles to navigate the BrickMMO city autonomously.
+
+> A fill list of applications can be viewed here:
+> https://applications.brickmmo.com/toggle
 
 Together, these systems create a miniature smart city in which students can develop, test, integrate, and demonstrate advanced programming concepts in an applied environment.
 
